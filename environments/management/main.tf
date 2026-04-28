@@ -27,3 +27,10 @@ module "networking" {
   public_subnets  = ["10.0.1.0/24", "10.0.2.0/24"]
   private_subnets = ["10.0.10.0/24", "10.0.20.0/24"]
 }
+module "security" {
+  source = "../../modules/security"
+
+  environment            = "management"
+  account_id             = data.aws_caller_identity.current.account_id
+  cloudtrail_bucket_name = "landing-zone-tfstate-006116051426"
+}
