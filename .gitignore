@@ -1,0 +1,32 @@
+# Terraform state — NEVER commit these
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+
+# Terraform working directory
+**/.terraform/
+.terraform/
+
+# Terraform lock files (optional — some teams commit this)
+# .terraform.lock.hcl
+
+# Terraform plan files
+*.tfplan
+*.plan
+
+# Variable files that may contain secrets
+*.tfvars
+*.tfvars.json
+
+# AWS credentials — just in case
+.env
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ
+.idea/
+*.iml
